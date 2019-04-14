@@ -1,1 +1,1 @@
-Welcome to the pyfuzzy wiki!
+*[[Generalized bell membership function
