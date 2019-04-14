@@ -1,1 +1,1 @@
-*[Generalized bell membership function
+*[[Generalized bell membership function
