@@ -1,0 +1,1 @@
+Generalized bell membership function
