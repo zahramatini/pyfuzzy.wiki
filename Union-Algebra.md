@@ -1,4 +1,4 @@
-This function calculates the fuzzy union of two sets fuzzy with help of algebraic union operator
+This function calculates the fuzzy union of two sets fuzzy with helps of algebraic union operator
 # Syntax
 out = union_algebra(U, A, B)
 # Description
