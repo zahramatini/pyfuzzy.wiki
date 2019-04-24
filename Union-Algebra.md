@@ -9,7 +9,7 @@ s(a, b) = a + b - a*b
 This function has three main arguments of the dictionary type, which specifies the first argument of the reference collection and the second and third arguments of sets or input relationships. 
 
 # Example
-If A,B is a fuzzy set like 
+If A,B is a fuzzy sets like 
 
 A = {1:0, 2:0.2, 3:0.4, 4:0.6, 5:0.8, 6:1}
 
