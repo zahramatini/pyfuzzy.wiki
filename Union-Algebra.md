@@ -1,8 +1,8 @@
-This function calculates the fuzzy union of two sets fuzzy with the help of algebraic union operator
+This function calculates the fuzzy union of two sets fuzzy with help of algebraic union operator
 # Syntax
 out = union_algebra(U, A, B)
 # Description
-**out = union_algebra(U, A, B)**: return union of fuzzy set or relation A and B with  formula 
+**out = union_algebra(U, A, B)**: return union of fuzzy sets or relation A and B with this formula 
 
 s(a, b) = a + b - a*b
 
