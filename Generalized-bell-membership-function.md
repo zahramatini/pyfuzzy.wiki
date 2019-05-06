@@ -8,7 +8,9 @@ y=gbellmf(X, PARAMS) returns a matrix which is the generalized bell
    Specifically, the formula for this membership function is:
 
 
+![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=bell(x,a,b,c)={1\over%20{1%20%2B%20{e^{-a(x-c)}}}}
+
 # Example
     y= gbellmf(x,[2 5 6])
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=bell(x,a,b,c)={1\over%20{1%20%2B%20{e^{2d}}}}
