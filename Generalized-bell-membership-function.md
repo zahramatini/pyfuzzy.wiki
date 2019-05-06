@@ -9,6 +9,6 @@ y=gbellmf(X, PARAMS) returns a matrix which is the generalized bell
 
 
 
-![](http://uupload.ir/files/5ms_screenshot_(7).png)
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=bell(x;a,b,c,d)=
 # Example
     y= gbellmf(x,[2 5 6])
