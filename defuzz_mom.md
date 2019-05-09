@@ -1,4 +1,5 @@
-This function computes defuzzification on a fuzzy set using  mean of maximum (MOM) Method.MOM approach can be regarded as the point where balance is obtained on a curve.
+This function computes defuzzification on a fuzzy set using  mean of maximum (MOM) Method.
+MOM approach can be regarded as the point where balance is obtained on a curve.
 # Syntax
 y=Defuzz_mom (A)
 # Description
