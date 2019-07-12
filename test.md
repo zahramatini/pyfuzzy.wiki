@@ -29,7 +29,7 @@ Membership values are computed for each input value in x.
 y = smf(x,[1 8])
 
 [f*]:http://chart.apis.google.com/chart?cht=tx&chl=if%20(x\leq%20a),%20%200
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(n)=\begin{cases}{if}%20(x\leq%20a)%20%200,if(a\leq%20x\leq%20{\frac{b+a}{2}}%20)2{{\frac{x-a}{b-a}}^{2}},1-2{{\frac{x-b}{b-a}}^{2}}if({\frac{a+b}{2}}\leq%20x\leq%20b%20),1%20if%20(x\geq%20b)\end{cases}
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b)=\begin{cases}{if}%20(x\leq%20a)%20%200,if(a\leq%20x\leq%20{\frac{b+a}{2}}%20)2{{\frac{x-a}{b-a}}^{2}},1-2{{\frac{x-b}{b-a}}^{2}}if({\frac{a+b}{2}}\leq%20x\leq%20b%20),1%20if%20(x\geq%20b)\end{cases}
 [f*]:http://chart.apis.google.com/chart?cht=tx&chl=if(a\leq%20x\leq%20{\frac{b+a}{2}}%20)2{{\frac{x-a}{b-a}}^{2}}
 
 [f*]:http://chart.apis.google.com/chart?cht=tx&chl=1-2{{\frac{x-b}{b-a}}^{2}}if({\frac{a+b}{2}}\leq%20x\leq%20b%20)
